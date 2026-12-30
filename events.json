@@ -782,5 +782,21 @@
       "title": "Spectacle musical \"Ahronos\" avec Sol Ligertwood, Juliette Weiss, Stefano Flora, Hari Baka et Vangelis Liodakis. Preneur de son: Vangelis Apostolou",
       "location": " Grotte de Melidoni"
     }
+  },
+  {
+    "id": "5aae8a49-553d-4b85-8094-9a6dc0918cfb",
+    "date": "30/12/2026",
+    "el": {
+      "title": "Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της",
+      "location": "Θέατρο \"Αντίβαρο\", Ρέθυμνο"
+    },
+    "en": {
+      "title": "She lets the unclouded sun shine on her face",
+      "location": "Theater \"Antivaro\", Rethymno"
+    },
+    "fr": {
+      "title": "Elle laisse le soleil, sans filtre, illuminer son visage",
+      "location": "Théâtre \"Antivaro\", Réthymnon"
+    }
   }
 ]
