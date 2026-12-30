@@ -846,5 +846,37 @@
       "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : V. Apostolou. Éclairage : M. Xiradakis",
       "location": "Théâtre \"Antivaro\", Réthymnon"
     }
+  },
+  {
+    "id": "629dadab-58b7-4f13-9dfd-0747f8b8e916",
+    "date": "05/02/2027",
+    "el": {
+      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\". Καταγραφή στίχων: Γ. Αλεφαντινός. Βίντεο: Α. Φραγκιαδάκη. Λαγούτο, τραγούδι: Ν. Σφηνιάς. Λαγούτο: Δ. Κοκολάκης. Κρουστά: Χ. Μπάκας. Ηχοληψία: Δ. Παπαδάκης. Φώτα: Μ. Ξηραδάκης",
+      "location": "Καλλιτεχνικός χώρος \"ΠΛΥΦΑ\", Αθήνα"
+    },
+    "en": {
+      "title": "Musical performance \"She lets the unclouded sun shine on her face\". Lyrics transcription: G. Alefantinos. Video: A. Fragiadaki. Lagouto, vocals: N. Sfinias. Lagouto: D. Kokolakis. Percussion: C. Bakas. Sound recording: D. Papadakis. Lighting: M. Xiradakis",
+      "location": "“PLYFA” Art Space, Athens"
+    },
+    "fr": {
+      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : D. Papadakis. Éclairage : M. Xiradakis",
+      "location": "Espace artistique «PLYFA», Athènes"
+    }
+  },
+  {
+    "id": "86918900-9c2b-4615-b269-74c6d4a8ead2",
+    "date": "06/02/2027",
+    "el": {
+      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\". Καταγραφή στίχων: Γ. Αλεφαντινός. Βίντεο: Α. Φραγκιαδάκη. Λαγούτο, τραγούδι: Ν. Σφηνιάς. Λαγούτο: Δ. Κοκολάκης. Κρουστά: Χ. Μπάκας. Ηχοληψία: Δ. Παπαδάκης. Φώτα: Μ. Ξηραδάκης",
+      "location": "Καλλιτεχνικός χώρος \"ΠΛΥΦΑ\", Αθήνα"
+    },
+    "en": {
+      "title": "Musical performance \"She lets the unclouded sun shine on her face\". Lyrics transcription: G. Alefantinos. Video: A. Fragiadaki. Lagouto, vocals: N. Sfinias. Lagouto: D. Kokolakis. Percussion: C. Bakas. Sound recording: D. Papadakis. Lighting: M. Xiradakis",
+      "location": "“PLYFA” Art Space, Athens"
+    },
+    "fr": {
+      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : D. Papadakis. Éclairage : M. Xiradakis",
+      "location": "Espace artistique «PLYFA», Athènes"
+    }
   }
 ]
