@@ -785,17 +785,65 @@
   },
   {
     "id": "5aae8a49-553d-4b85-8094-9a6dc0918cfb",
-    "date": "30/12/2026",
+    "date": "14/11/2026",
     "el": {
-      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\"",
+      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\". Καταγραφή στίχων: Γ. Αλεφαντινός. Βίντεο: Α. Φραγκιαδάκη. Λαγούτο, τραγούδι: Ν. Σφηνιάς. Λαγούτο: Δ. Κοκολάκης. Κρουστά: Χ. Μπάκας. Ηχοληψία: Β. Αποστόλου. Φώτα: Μ. Ξηραδάκης",
       "location": "Θέατρο \"Αντίβαρο\", Ρέθυμνο"
     },
     "en": {
-      "title": "Musical performance \"She lets the unclouded sun shine on her face\"",
+      "title": "Musical performance \"She lets the unclouded sun shine on her face\". Lyrics transcription: G. Alefantinos. Video: A. Fragiadaki. Lagouto, vocals: N. Sfinias. Lagouto: D. Kokolakis. Percussion: C. Bakas. Sound recording: V. Apostolou. Lighting: M. Xiradakis",
       "location": "Theater \"Antivaro\", Rethymno"
     },
     "fr": {
-      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\"",
+      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : V. Apostolou. Éclairage : M. Xiradakis",
+      "location": "Théâtre \"Antivaro\", Réthymnon"
+    }
+  },
+  {
+    "id": "167a0661-3dfa-4063-8f63-33552d6cee92",
+    "date": "15/11/2026",
+    "el": {
+      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\". Καταγραφή στίχων: Γ. Αλεφαντινός. Βίντεο: Α. Φραγκιαδάκη. Λαγούτο, τραγούδι: Ν. Σφηνιάς. Λαγούτο: Δ. Κοκολάκης. Κρουστά: Χ. Μπάκας. Ηχοληψία: Β. Αποστόλου. Φώτα: Μ. Ξηραδάκης",
+      "location": "Θέατρο \"Αντίβαρο\", Ρέθυμνο"
+    },
+    "en": {
+      "title": "Musical performance \"She lets the unclouded sun shine on her face\". Lyrics transcription: G. Alefantinos. Video: A. Fragiadaki. Lagouto, vocals: N. Sfinias. Lagouto: D. Kokolakis. Percussion: C. Bakas. Sound recording: V. Apostolou. Lighting: M. Xiradakis",
+      "location": "Theater \"Antivaro\", Rethymno"
+    },
+    "fr": {
+      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : V. Apostolou. Éclairage : M. Xiradakis",
+      "location": "Théâtre \"Antivaro\", Réthymnon"
+    }
+  },
+  {
+    "id": "5af117bf-cb11-40e9-aa7a-5a1c00cb707b",
+    "date": "21/11/2026",
+    "el": {
+      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\". Καταγραφή στίχων: Γ. Αλεφαντινός. Βίντεο: Α. Φραγκιαδάκη. Λαγούτο, τραγούδι: Ν. Σφηνιάς. Λαγούτο: Δ. Κοκολάκης. Κρουστά: Χ. Μπάκας. Ηχοληψία: Β. Αποστόλου. Φώτα: Μ. Ξηραδάκης",
+      "location": "Θέατρο \"Αντίβαρο\", Ρέθυμνο"
+    },
+    "en": {
+      "title": "Musical performance \"She lets the unclouded sun shine on her face\". Lyrics transcription: G. Alefantinos. Video: A. Fragiadaki. Lagouto, vocals: N. Sfinias. Lagouto: D. Kokolakis. Percussion: C. Bakas. Sound recording: V. Apostolou. Lighting: M. Xiradakis",
+      "location": "Theater \"Antivaro\", Rethymno"
+    },
+    "fr": {
+      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : V. Apostolou. Éclairage : M. Xiradakis",
+      "location": "Théâtre \"Antivaro\", Réthymnon"
+    }
+  },
+  {
+    "id": "43cc7693-13c3-47ca-bf5b-49c8d285887a",
+    "date": "22/11/2026",
+    "el": {
+      "title": "Μουσική παράσταση \"Τον ήλιο τον ασκόνιστο βάνει στο πρόσωπό της\". Καταγραφή στίχων: Γ. Αλεφαντινός. Βίντεο: Α. Φραγκιαδάκη. Λαγούτο, τραγούδι: Ν. Σφηνιάς. Λαγούτο: Δ. Κοκολάκης. Κρουστά: Χ. Μπάκας. Ηχοληψία: Β. Αποστόλου. Φώτα: Μ. Ξηραδάκης",
+      "location": "Θέατρο \"Αντίβαρο\", Ρέθυμνο"
+    },
+    "en": {
+      "title": "Musical performance \"She lets the unclouded sun shine on her face\". Lyrics transcription: G. Alefantinos. Video: A. Fragiadaki. Lagouto, vocals: N. Sfinias. Lagouto: D. Kokolakis. Percussion: C. Bakas. Sound recording: V. Apostolou. Lighting: M. Xiradakis",
+      "location": "Theater \"Antivaro\", Rethymno"
+    },
+    "fr": {
+      "title": "spectacle musical \"Elle laisse le soleil, sans filtre, illuminer son visage\". Transcription des paroles : G. Alefantinos. Vidéo : A. Fragiadaki. Lagouto, chant : N. Sfinias. Lagouto : D. Kokolakis. Percussions : C. Bakas. Enregistrement sonore : V. Apostolou. Éclairage : M. Xiradakis",
       "location": "Théâtre \"Antivaro\", Réthymnon"
     }
   }
